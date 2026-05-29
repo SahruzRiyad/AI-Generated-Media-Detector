@@ -1,0 +1,30 @@
+# Base experiment config. Copy & override per model (e.g. configs/vit_image.yaml).
+experiment_name: baseline
+
+data:
+  root: data/processed
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  val_split: 0.2
+
+model:
+  name: resnet50        # one of: resnet50, vit_base, xception, video_r3d
+  pretrained: true
+  num_classes: 2        # real vs ai-generated
+
+train:
+  epochs: 20
+  lr: 0.0001
+  weight_decay: 0.0001
+  optimizer: adamw
+  device: cuda          # or cpu
+  seed: 42
+
+eval:
+  # datasets the model was NOT trained on, to measure cross-generator generalization
+  ood_datasets: []
+
+output:
+  checkpoint_dir: checkpoints
+  log_dir: experiments

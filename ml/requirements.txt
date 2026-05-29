@@ -1,0 +1,22 @@
+# Core DL
+torch
+torchvision
+timm                # pretrained CNNs + Vision Transformers
+numpy
+pillow
+opencv-python       # video frame extraction
+
+# Training / experiment tracking
+scikit-learn        # metrics (accuracy, ROC-AUC, confusion matrix)
+pandas
+matplotlib
+tqdm
+pyyaml              # config files
+tensorboard         # optional logging
+
+# Explainability
+grad-cam            # pytorch-grad-cam
+captum              # optional, attribution methods
+
+# Notebooks
+jupyter

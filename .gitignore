@@ -7,6 +7,8 @@ __pycache__/
 *.so
 
 # Distribution / packaging
+.claude
+context.md
 .Python
 build/
 develop-eggs/
@@ -216,3 +218,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project specific ---
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.h5
+*.safetensors
+
+# Datasets, checkpoints, runs, uploads (keep the dirs via .gitkeep)
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+ml/checkpoints/*
+!ml/checkpoints/.gitkeep
+ml/experiments/*
+!ml/experiments/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend (Node)
+node_modules/
+.next/
+frontend/dist/
+frontend/build/
+.env.local

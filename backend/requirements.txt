@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart        # file uploads
+pydantic
+pydantic-settings
+python-dotenv
+supabase                # visitor/usage stats
+pillow
+numpy
+opencv-python           # video frame handling
+
+# Inference (must match ml/ versions). The backend imports ml/src/inference.
+torch
+torchvision
+timm
+grad-cam
